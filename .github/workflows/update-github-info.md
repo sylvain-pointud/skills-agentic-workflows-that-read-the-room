@@ -41,8 +41,7 @@ Update only `site/content/github-info.md` with concise, accurate summaries and
 links to the original sources. Preserve useful existing content and avoid
 repeating updates already on the site or in an open pull request.
 
-Use the `create-pull-request` safe output to propose the changes for Mona to
-review; summarize the changes and their sources in the pull request. Never push
-directly to the default branch. If there are no new relevant updates, use
-`noop` with a brief reason. If required files, sources, or pull request data
-are unavailable, use `report_incomplete` and do not propose changes.
+Open a pull request for Mona to review. 
+Use a pull request title that mentions Mona or GitHub Info. 
+Do not write directly to `main`;
+rely on `safe-outputs` with `create-pull-request`.
